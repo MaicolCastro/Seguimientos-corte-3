@@ -1,0 +1,29 @@
+body {
+  scroll-behavior: smooth;
+}
+
+/* Estilo y animación para las secciones */
+section {
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  opacity: 0.95;
+  padding: 2rem 1rem;
+}
+
+section:hover {
+  transform: scale(1.01);
+  opacity: 1;
+}
+
+/* Imágenes adaptadas */
+img {
+  border-radius: 10px;
+  max-height: 300px;
+  object-fit: cover;
+  width: 100%;
+  margin: 1rem 0;
+}
+
+/* Espaciado para títulos */
+h2 {
+  margin-top: 2rem;
+}

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Python - Guía de Estudio</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="container-fluid">
+    <ul><li><strong>Python</strong></li></ul>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="java.html">Java</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <section>
+      <hgroup>
+        <h2>Python</h2>
+        <h3>Temas fundamentales para tu parcial</h3>
+      </hgroup>
+
+      <p>Python es un lenguaje de programación interpretado, de alto nivel y con una sintaxis muy clara. Es ideal para principiantes y ampliamente usado en ciencia de datos, desarrollo web y automatización.</p>
+
+      <img src="https://source.unsplash.com/featured/?python,code" alt="Código Python" />
+
+      <h3>Estructuras de Control</h3>
+      <p>Permiten controlar el flujo de ejecución del programa según condiciones.</p>
+
+      <h4>Condicionales</h4>
+      <pre><code>edad = 18
+
+if edad >= 18:
+    print(\"Eres mayor de edad\")
+else:
+    print(\"Eres menor de edad\")</code></pre>
+
+      <h4>if - elif - else</h4>
+      <pre><code>nota = 85
+
+if nota >= 90:
+    print(\"Excelente\")
+elif nota >= 70:
+    print(\"Aprobado\")
+else:
+    print(\"Reprobado\")</code></pre>
+
+      <h3>Ciclos (Bucles)</h3>
+      <p>Permiten ejecutar una acción repetidamente.</p>
+
+      <h4>while</h4>
+      <pre><code>i = 1
+while i <= 5:      <h3>Diccionarios</h3>
+      <p>Los diccionarios en Python almacenan pares clave-valor. Son muy útiles para representar objetos o configuraciones.</p>
+      <pre><code>persona = {
+    \"nombre\": \"Ana\",
+    \"edad\": 30,
+    \"ciudad\": \"Bogotá\"
+}
+
+print(persona[\"nombre\"])  # Ana</code></pre>
+
+      <h3>Tuplas</h3>
+      <p>Las tuplas son como listas, pero inmutables. Es decir, no se pueden modificar una vez creadas.</p>
+      <pre><code>coordenadas = (10.5, 20.3)
+print(coordenadas[0])  # 10.5</code></pre>
+
+      <h3>Listas</h3>
+      <p>Las listas son colecciones ordenadas y mutables de elementos. Se usan para almacenar secuencias de datos.</p>
+      <pre><code>frutas = [\"manzana\", \"banana\", \"cereza\"]
+frutas.append(\"naranja\")
+print(frutas[1])  # banana</code></pre>
+
+      <h3>Ejemplo práctico</h3>
+      <p>Combinar estructuras para mostrar información de usuarios:</p>
+      <pre><code>usuarios = [
+    {\"nombre\": \"Luis\", \"edad\": 25},
+    {\"nombre\": \"Marta\", \"edad\": 30}
+]
+
+for usuario in usuarios:
+    print(usuario[\"nombre\"], \"tiene\", usuario[\"edad\"], \"años\")</code></pre>
+
+    </section>
+  </main>
+</body>
+</html>
+
+    print(i)
+    i += 1</code></pre>
+
+      <h4>for</h4>
+      <pre><code>for i in range(5):
+    print(\"Iteración\", i)</code></pre>

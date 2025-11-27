@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Java - Guía de Estudio</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="container-fluid">
+    <ul><li><strong>Java</strong></li></ul>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="python.html">Python</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <section>
+      <hgroup>
+        <h2>Java</h2>
+        <h3>Temas clave para tu parcial</h3>
+      </hgroup>
+      <p>Java es un lenguaje de programación ampliamente utilizado, orientado a objetos, con una sintaxis robusta y fuertemente tipada.</p>
+
+      <img src="https://source.unsplash.com/featured/?java,code" alt="Código Java" />
+
+      <h3>Paradigma - POO</h3>
+      <p>Java implementa la <strong>Programación Orientada a Objetos</strong> (POO), que se basa en conceptos como clases, objetos, encapsulamiento, herencia y polimorfismo. La POO ayuda a estructurar mejor el código, hacerlo más reutilizable y modular.</p>
+
+      <h3>Clase, método y atributo</h3>
+      <ul>
+        <li><strong>Clase:</strong> Modelo o plantilla que define un tipo de objeto.</li>
+        <li><strong>Atributo:</strong> Variable dentro de una clase que representa el estado de un objeto.</li>
+        <li><strong>Método:</strong> Función dentro de la clase que define el comportamiento del objeto.</li>
+      </ul>
+
+      <h3>Visibilidad - public y private</h3>
+      <p>
+        <strong>public:</strong> accesible desde cualquier clase.<br>
+        <strong>private:</strong> accesible solo desde la misma clase.<br>
+        También existen <code>protected</code> y <em>default</em> (sin modificador).
+      </p>
+
+      <h3>Encapsulamiento - get y set</h3>
+      <p>Consiste en ocultar el estado interno de un objeto y acceder a él mediante métodos públicos:</p>
+      <pre><code>private String nombre;
+
+public String getNombre() {
+    return nombre;
+}
+
+public void setNombre(String nombre) {
+    this.nombre = nombre;
+}
+</code></pre>
+
+      <h3>Constructor - sobrecarga</h3>
+      <p>Un constructor se usa para crear instancias de una clase. La sobrecarga permite múltiples constructores con distintos parámetros.</p>
+      <pre><code>public Persona() {}
+public Persona(String nombre) {
+    this.nombre = nombre;
+}</code></pre>
+
+      <h3>Herencia - Agregación</h3>
+      <ul>
+        <li><strong>Herencia:</strong> permite que una clase hija herede atributos y métodos de una clase padre. <code>class Estudiante extends Persona</code></li>
+        <li><strong>Agregación:</strong> relación entre clases donde una contiene a otra. Ej: una clase <code>Carro</code> tiene un atributo <code>Motor</code>.</li>
+      </ul>
+
+      <h3>Métodos abstractos</h3>
+      <p>Se definen en clases abstractas y deben implementarse en las subclases.</p>
+      <pre><code>abstract class Animal {
+  abstract void sonido();
+}</code></pre>
+
+      <h3>Clases, Métodos y Atributos Final</h3>
+      <ul>
+        <li><code>final class</code>: no se puede heredar.</li>
+        <li><code>final method</code>: no se puede sobrescribir.</li>
+        <li><code>final variable</code>: valor constante, no se puede cambiar después de asignado.</li>
+      </ul>
+
+      <h3>Interfaces</h3>
+      <p>Una interfaz define un contrato que una clase debe implementar. Contiene solo métodos abstractos (hasta Java 8).</p>
+      <pre><code>interface Vehiculo {
+  void encender();
+}
+
+class Auto implements Vehiculo {
+  public void encender() {
+    System.out.println("Auto encendido");
+  }
+}</code></pre>
+
+      <h3>Excepciones</h3>
+      <p>Java permite manejar errores de forma controlada mediante bloques <code>try-catch-finally</code>. También puedes lanzar tus propias excepciones.</p>
+      <pre><code>try {
+  int resultado = 10 / 0;
+} catch (ArithmeticException e) {
+  System.out.println(\"Error: \" + e.getMessage());
+} finally {
+  System.out.println(\"Finalizando\");
+}</code></pre>
+
+      <h3>Hilos (Threads)</h3>
+      <p>Java permite ejecución concurrente con hilos usando <code>Thread</code> o <code>Runnable</code>.</p>
+      <pre><code>class MiHilo extends Thread {
+  public void run() {
+    System.out.println(\"Hilo en ejecución\");
+  }
+}</code></pre>
+
+      <h3>Listas</h3>
+      <p>Java ofrece clases como <code>ArrayList</code> y <code>LinkedList</code> para manejar listas dinámicas.</p>
+      <pre><code>import java.util.ArrayList;
+
+ArrayList<String> lista = new ArrayList<>();
+lista.add(\"Elemento 1\");</code></pre>
+
+      <h3>Enum</h3>
+      <p>Los <code>enum</code> son tipos especiales que representan un conjunto de constantes predefinidas.</p>
+      <pre><code>enum Dia {
+  LUNES, MARTES, MIERCOLES;
+}</code></pre>
+
+      <h3>JavaFX</h3>
+      <p>JavaFX es un framework para crear interfaces gráficas modernas.</p>
+      <pre><code>import javafx.application.Application;
+
+public class App extends Application {
+  public void start(Stage stage) {
+    stage.setTitle(\"Hola JavaFX\");
+    stage.show();
+  }
+}</code></pre>
+
+      <h3>Serialización - Manejo de Archivos</h3>
+      <p>Serializar es convertir un objeto en un flujo de bytes para guardarlo o transmitirlo.</p>
+      <pre><code>ObjectOutputStream out = new ObjectOutputStream(new FileOutputStream(\"archivo.dat\"));
+out.writeObject(objeto);</code></pre>
+
+    </section>
+  </main>
+</body>
+</html>
